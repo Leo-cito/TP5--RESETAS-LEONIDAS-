@@ -1,0 +1,21 @@
+h1{
+    color: #415a77;
+}
+h3{
+    color: black;
+}
+p{
+    color: #778da9;
+}
+a:link {
+    color: #0d1b2a;
+    text-decoration: none;
+}
+a:hover{
+    color: #1b263b;
+    text-decoration: underline;
+}
+a:active{
+    color: #e0e1dd;
+    text-decoration: underline;
+}
